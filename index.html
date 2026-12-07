@@ -4,487 +4,573 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Portfólio de Eber Cintra - Desenvolvedor Full Stack: Java, Spring Boot, React, React Native, APIs REST e PostgreSQL. Serratec/SENAI-RJ." />
-  <title>Eber Cintra - Desenvolvedor Fullstack</title>
-  <!-- Favicon (usa o logo do projeto; pode trocar por favicon.ico em assets/) -->
+  <title>Eber Cintra — Desenvolvedor Full Stack</title>
+  <meta
+    name="description"
+    content="Portfólio de Eber Cintra, Desenvolvedor Full Stack com experiência em Java, Spring Boot, React, React Native, TypeScript, APIs REST e PostgreSQL."
+  />
+  <meta name="author" content="Eber Cintra" />
+  <link rel="canonical" href="https://portifolio-eber.netlify.app/" />
+
+  <!-- Favicon -->
   <link rel="icon" href="assets/logo.png" type="image/png" />
   <link rel="apple-touch-icon" href="assets/logo.png" />
-  <!-- Open Graph (troque content da og:url e og:image pela URL completa quando publicar) -->
+
+  <!-- Open Graph -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Eber Cintra - Desenvolvedor Fullstack" />
-  <meta property="og:description" content="Portfólio: Java, Spring Boot, React, React Native, APIs REST e PostgreSQL. Serratec/SENAI-RJ." />
-  <meta property="og:image" content="assets/Perfil.png" />
-  <meta property="og:url" content="" />
+  <meta property="og:title" content="Eber Cintra — Desenvolvedor Full Stack" />
+  <meta
+    property="og:description"
+    content="Aplicações web e mobile, APIs REST e soluções funcionais com Java, Spring Boot, React, React Native, TypeScript e PostgreSQL."
+  />
+  <meta property="og:image" content="https://portifolio-eber.netlify.app/assets/Perfil.png" />
+  <meta property="og:url" content="https://portifolio-eber.netlify.app/" />
   <meta property="og:locale" content="pt_BR" />
+
+  <!-- Fonts & Icons -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
-  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
-  </script>
-
-  <script type="text/javascript">
-    emailjs.init('nM30MDPrTH_IBtVOn')
-  </script>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+  />
 
   <link rel="stylesheet" href="style.css" />
+
+  <!-- EmailJS -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" defer></script>
+  <script defer>
+    window.addEventListener("DOMContentLoaded", () => {
+      if (window.emailjs) {
+        window.emailjs.init("nM30MDPrTH_IBtVOn");
+      }
+    });
+  </script>
+
+  <!-- Módulos do Portfólio -->
+  <script src="js/modules/utils.js" defer></script>
+  <script src="js/data/projects.js" defer></script>
+  <script src="js/data/skills.js" defer></script>
+  <script src="js/modules/theme.js" defer></script>
+  <script src="js/modules/navbar.js" defer></script>
+  <script src="js/modules/modals.js" defer></script>
+  <script src="js/modules/projects.js" defer></script>
+  <script src="js/modules/skills.js" defer></script>
+  <script src="js/modules/contact.js" defer></script>
+  <script src="js/main.js" defer></script>
 </head>
 
 <body>
-  <div class="container">
-    <header>
-      <nav class="nav">
-        <div id="mobile-menu" class="menu-icon" aria-label="Abrir Menu" role="button" tabindex="0">
-          <i class="fas fa-bars"></i>
-        </div>
-        <ul class="nav-list" id="nav-list">
-          <li><a href="#home" title="Pagina Principal"><img src="assets/logo.png" alt="Logo" class="logo" /></a></li>
-          <li><a href="#home" title="Pagina Principal">Home</a></li>
-          <li><a href="#works" title="Conheça um pouco do que já aprontei">Works</a></li>
-          <li><a href="#about" title="Um pouco sobre minha jornada">About</a></li>
-          <li><a href="#contact" title="Estou aguardando seu contato">Contact</a></li>
-          <li><a href="mailto:cintra.eber@gmail.com" title="Bora?">💬 Me Contrate</a></li>
-          <li id="theme-toggle" aria-label="Alternar claro/escuro" role="button" tabindex="1" title="Alternar tema">🌓
-          </li>
-        </ul>
-      </nav>
-    </header>
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
 
+  <!-- HEADER / NAVEGAÇÃO -->
+  <header class="site-header">
+    <nav class="nav" aria-label="Navegação principal">
+      <a href="#inicio" class="brand" aria-label="Eber Cintra - Ir para o início">
+        <img src="assets/logo.png" alt="Logo Eber Cintra" class="logo" width="36" height="36" />
+        <span class="brand-name">Eber Cintra</span>
+      </a>
 
-    <section id="home" class="home">
-      <div class="content">
-        <div>
-          <h1>Olá, meu nome é <br /><span>Eber Cintra</span></h1>
+      <ul class="nav-list" id="nav-list">
+        <li><a href="#inicio" class="nav-link">Início</a></li>
+        <li><a href="#projetos" class="nav-link">Projetos</a></li>
+        <li><a href="#habilidades" class="nav-link">Habilidades</a></li>
+        <li><a href="#sobre" class="nav-link">Sobre mim</a></li>
+        <li><a href="#contato" class="nav-link">Contato</a></li>
+      </ul>
 
-          Desenvolvedor Fullstack formado pelo Serratec/Senai -RJ<br />
-          Java | Spring Boot | React/React Native | APIs REST | PostgreSQL |
-          Aplicações Web e Mobile
-        </div>
-        <div class="profile-pic-container">
-          <img src="assets/Perfil.png" alt="Eber Cintra" class="profile-pic" />
-        </div>
+      <div class="nav-actions">
+        <button
+          id="theme-toggle"
+          type="button"
+          class="icon-btn"
+          aria-label="Alternar tema claro e escuro"
+          aria-pressed="false"
+          title="Alternar tema"
+        >
+          <i class="fa-solid fa-moon" aria-hidden="true"></i>
+        </button>
+
+        <a href="#contato" class="nav-cta">
+          <i class="fa-regular fa-paper-plane" aria-hidden="true"></i>
+          Vamos conversar
+        </a>
+
+        <button
+          id="mobile-menu"
+          type="button"
+          class="icon-btn menu-toggle"
+          aria-label="Abrir menu de navegação"
+          aria-expanded="false"
+          aria-controls="nav-list"
+        >
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
       </div>
-    </section>
+    </nav>
+  </header>
 
-    <section id="works">
-      <hr />
-      <h2><i class="fas fa-laptop-code"></i>Works</h2>
-
-      <!-- Desafio Escribo-->
-      <div class="content">
-        <div>
-          <h3>Escribo - Gerador de Plano de Aula</h3>
-          Desafio Escribo - Uma aplicação web que gera planos de aula personalizados utilizando a API Gemini da Google e
-          armazena os
-          resultados no Supabase.
-          <p class="stacks">
-
-            <i class="fa-solid fa-database" title="Supabase"></i>
-            <i class="fab fa-google" title="Google Gemini API"></i>
-            <i class="fab fa-html5" title="HTML"></i>
-            <i class="fab fa-css3-alt" title="CSS"></i>
-            <i class="fab fa-js" title="JavaScript"></i>
-
-          </p>
-          <div class="buttons">
-            <button class="btn"
-              onclick="window.location.href='https://cintra444.github.io/escribo-gerar-aulas-ia/'">Aplicação</button>
-            <button class="btn repository-btn"
-              onclick="openModal('https://github.com/cintra444/escribo-gerar-aulas-ia')">Repository</button>
-          </div>
-        </div>
-
-        <div class="project-pic-container">
-          <img src="assets/escribo.jpg" alt="Desafio Escribo" class="project-pic" loading="lazy" onclick="abrirLightbox(this.src)" />
-        </div>
-      </div>
-
-      <div class="divisor-com-icone">
-        <span>• • •</span>
-      </div>
-
-      <!-- projeto fruttyoog api e app-->
-      <div class="content">
-        <div>
-          <h3>Fruttyoog</h3>
-          Em desenvolvimento: APIs REST, que tem como objetivo facilitar a gestão de uma empresa
-          de produtos caseiros variados. A API foi desenvolvida para gerenciar categorias de
-          produtos, clientes, fornecedores, pedidos, compras entre outras entidades. A aplicação
-          utiliza autenticação JWT para segurança e segue o padrão CRUD (Create, Read, Update,
-          Delete) em suas principais entidades.
-          <p class="stacks">
-
-            <i class="fab fa-java" title="Java"></i>
-            <i class="fas fa-leaf" title="Spring Boot"></i>
-            <i class="fas fa-lock" title="JWT"></i>
-            <i class="fas fa-database" title="PostgreSQL"></i>
-            <i class="fas fa-code" title="Springdoc OpenAPI"></i>
-            <i class="fas fa-envelope" title="Twilio SDK"></i>
-            <i class="fas fa-file-pdf" title="iText"></i>
-          </p>
-          <div class="buttons">
-            <button class="btn" onclick="window.location.href='aplicacao.html'">Aplicação</button>
-            <button class="btn repository-btn"
-              onclick="openModal('https://github.com/cintra444/fruttyoog/tree/master/workspace')">Repository</button>
-          </div>
-        </div>
-
-        <div class="project-pic-container">
-          <img src="assets/fruttyoog.png" alt="Fruttyoog API" class="project-pic" loading="lazy" onclick="abrirLightbox(this.src)" />
-        </div>
-      </div>
-
-      <div class="divisor-com-icone">
-        <span>• • •</span>
-      </div>
-
-      <div class="content">
-        <div>
-          <h3>FruttyoogApp</h3>
-          Em desenvolvimento. Está sendo desenvolvida em React Native para consumir as APIs REST do
-          projeto Fruttyoog. Estou utilizando typescript para garantir uma melhor tipagem e
-          organização do código. O aplicativo tem como objetivo facilitar a gestão de produtos
-          caseiros variados, permitindo que os usuários façam pedidos e compras de forma prática e
-          eficiente.
-          <p class="stacks">
-
-            <i class="fab fa-react" title="React Native"></i>
-            <i class="fab fa-html5" title="HTML"></i>
-            <i class="fab fa-css3-alt" title="CSS"></i>
-            <i class="fas fa-network-wired" title="APIs REST"></i>
-            <i class="fas fa-lock" title="JWT"></i>
-          </p>
-
-          <div class="buttons">
-            <button class="btn" onclick="window.location.href='aplicacao.html'">Aplicação</button>
-            <button class="btn repository-btn"
-              onclick="openModal('https://github.com/cintra444/fruttyoogApp/tree/master')">Repository</button>
+  <main id="conteudo-principal" class="container">
+    <!-- HERO -->
+    <section id="inicio" class="hero-section">
+      <div class="hero-card">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <i class="fa-solid fa-code" aria-hidden="true"></i>
+            Desenvolvedor Full Stack
           </div>
 
-        </div>
-        <div class="project-pic-container">
-          <img src="assets/app.png" alt="Fruttyoog App" class="project-pic" loading="lazy" onclick="abrirLightbox(this.src)" />
-        </div>
-      </div>
+          <h1 class="hero-title">
+            Olá, sou <span>Eber Cintra</span>.
+          </h1>
 
+          <p class="hero-description">
+            Desenvolvo aplicações web e mobile, APIs REST e soluções que transformam problemas reais em sistemas funcionais.
+          </p>
 
-      <!-- Modal -->
-      <div id="repositoryModal" class="modal">
-        <div class="modal-content">
-          <span class="close" onclick="closeModal()">&times;</span>
-          <p>Digite seu usuário do GitHub para conceder acesso aos repositórios privados.</p>
-          <input type="text" id="github-username" placeholder="Nome de usuário do GitHub" />
-          <div class="modal-buttons">
-            <button class="btn" onclick="addUser()">Adicionar</button>
-            <a id="github-link" href="https://github.com/cintra444" target="_blank" class="btn github-btn"
-              rel="noopener">
-              <i class="fab fa-github"></i> GitHub
+          <div class="hero-chips" aria-label="Principais tecnologias">
+            <span class="chip chip-accent">Java</span>
+            <span class="chip chip-accent">Spring Boot</span>
+            <span class="chip chip-accent">React</span>
+            <span class="chip chip-accent">React Native</span>
+            <span class="chip chip-accent">TypeScript</span>
+            <span class="chip chip-accent">PostgreSQL</span>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#projetos" class="btn btn-primary">
+              <i class="fa-solid fa-laptop-code" aria-hidden="true"></i>
+              Ver projetos
+            </a>
+            <a href="#contato" class="btn btn-secondary">
+              <i class="fa-regular fa-comments" aria-hidden="true"></i>
+              Vamos conversar
             </a>
           </div>
-          <p id="modal-form-status" aria-live="polite" class="sr-only"></p>
-        </div>
-      </div>
 
-      <div class="divisor-com-icone">
-        <span>• • •</span>
-      </div>
-
-      <!-- projeto Petropolis Participa api e app-->
-      <div class="content">
-        <div>
-          <h3>Petrópolis Participa API REST</h3>
-          Desenvolvimento em grupo para criar o backend deste projeto. Utilizamos Java Spring Boot, com
-          o objetivo de criar uma API robusta e eficiente para interagir com o front-end. A aplicação
-          foi projetada para permitir que os cidadãos de Petrópolis solicitem serviços emergenciais
-          diretamente às secretarias da prefeitura.
-
-          <p class="stacks">
-            <i class="fab fa-java" title="Java"></i>
-            <i class="fas fa-leaf" title="Spring Boot"></i>
-            <i class="fas fa-database" title="PostgreSQL"></i>
-            <i class="fas fa-code" title="Springdoc OpenAPI"></i>
-            <i class="fas fa-lock" title="JWT"></i>
-          </p>
-          <div class="buttons">
-            <button class="btn" onclick="window.location.href='aplicacao.html'">Aplicação</button>
-            <button class="btn repository-btn"
-              onclick="openModal('https://github.com/serratec/2024_2_Petropolis-Participa-PMP_Backend')">Repository</button>
+          <div class="hero-socials" aria-label="Links profissionais">
+            <a href="https://github.com/cintra444" target="_blank" rel="noopener noreferrer" class="social-pill">
+              <i class="fa-brands fa-github" aria-hidden="true"></i>
+              GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/ebercintra/" target="_blank" rel="noopener noreferrer" class="social-pill">
+              <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+              LinkedIn
+            </a>
+            <a href="assets/eber_curriculo_.pdf" target="_blank" rel="noopener noreferrer" class="social-pill">
+              <i class="fa-regular fa-file-pdf" aria-hidden="true"></i>
+              Currículo (PDF)
+            </a>
           </div>
-
         </div>
-        <div class="project-pic-container">
-          <img src="./assets/petropolis_api.png" alt="Petropolis Participa API" class="project-pic" loading="lazy"
-            onclick="abrirLightbox(this.src)" />
-        </div>
-      </div>
 
-      <div class="divisor-com-icone">
-        <span>• • •</span>
-      </div>
-
-      <div class="content">
-        <div>
-          <h3>Petrópolis Participa - site</h3>
-          O front-end deste projeto foi desenvolvido utilizando React, proporcionando uma interface
-          moderna e responsiva para os usuários. A aplicação permite que os cidadãos se cadastrem
-          e solicitem serviços emergenciais diretamente às secretarias da prefeitura.
-          O design foi cuidadosamente elaborado para garantir uma experiência intuitiva e agradável
-          para os usuários.
-          <p class="stacks">
-            <i class="fab fa-react" title="React"></i>
-            <i class="fab fa-html5" title="HTML"></i>
-            <i class="fab fa-css3-alt" title="CSS"></i>
-            <i class="fas fa-network-wired" title="APIs REST"></i>
-            <i class="fas fa-lock" title="JWT"></i>
-          </p>
-
-          <div class="buttons">
-            <button class="btn" onclick="window.location.href='aplicacao.html'">Aplicação</button>
-            <button class="btn repository-btn"
-              onclick="openModal('https://github.com/serratec/2024_2_Petropolis-Participa-PMP_FrontEnd')">Repository</button>
+        <div class="hero-media">
+          <div class="profile-frame">
+            <img
+              src="assets/Perfil.png"
+              alt="Foto de Eber Cintra"
+              class="profile-pic"
+              width="235"
+              height="203"
+            />
           </div>
-
-        </div>
-        <div class="project-pic-container">
-          <img src="assets/petropolis.png" alt="Petropolis Participa App" class="project-pic" loading="lazy"
-            onclick="abrirLightbox(this.src)" />
-        </div>
-      </div>
-
-      <div class="divisor-com-icone">
-        <span>• • •</span>
-      </div>
-
-      <!-- Desafio Neki api e site-->
-      <div class="content">
-        <div>
-          <h3>Gerenciador Eventos API REST</h3>
-          Desenvolvi este projeto como parte de um desafio para criar um gerenciador de eventos
-          utilizando Java Spring Boot. O objetivo foi construir uma aplicação robusta e
-          eficiente para gerenciar eventos, incluindo funcionalidades de administração, login,
-          upload de imagens, gerenciamento de usuários, cadastro de eventos, etc.
-          <p class="stacks">
-            <i class="fab fa-java" title="Java"></i>
-            <i class="fas fa-leaf" title="Spring Boot"></i>
-            <i class="fas fa-lock" title="JWT"></i>
-            <i class="fas fa-database" title="PostgreSQL"></i>
-            <i class="fas fa-code" title="Springdoc OpenAPI"></i>
-
-          </p>
-
-          <div class="buttons">
-            <button class="btn" onclick="window.location.href='aplicacao.html'">Aplicação</button>
-            <button class="btn repository-btn"
-              onclick="openModal('https://github.com/cintra444/desafio_Neki')">Repository</button>
-          </div>
-
-        </div>
-        <div class="project-pic-container">
-          <img src="./assets/Neki_api.png" alt="Gerenciador eventos API" class="project-pic" loading="lazy"
-            onclick="abrirLightbox(this.src)" />
-        </div>
-      </div>
-
-      <div class="divisor-com-icone">
-        <span>• • •</span>
-      </div>
-
-      <div class="content">
-        <div>
-          <h3>Gerenciador Eventos - site</h3>
-          Front-end para o consumo da Api Gerenciador Eventos. Desenvolvido em React com
-          interface moderna e responsiva. O objetivo é proporcionar uma interface intuitiva e
-          eficiente para os usuários interagirem com o gerenciador de eventos.
-          <p class="stacks">
-            <i class="fab fa-react" title="React"></i>
-            <i class="fab fa-html5" title="HTML"></i>
-            <i class="fab fa-css3-alt" title="CSS"></i>
-            <i class="fas fa-network-wired" title="APIs REST"></i>
-            <i class="fas fa-lock" title="JWT"></i>
-            <i class="fas fa-database" title="PostgreSQL"></i>
-          </p>
-
-          <div class="buttons">
-            <button class="btn" onclick="window.location.href='aplicacao.html'">Aplicação</button>
-            <button class="btn repository-btn"
-              onclick="openModal('https://github.com/cintra444/desafio_residencia-FRONT-END_Gerenciador_eventos')">Repository</button>
-          </div>
-
-        </div>
-        <div class="project-pic-container">
-          <img src="assets/desafioNeki.png" alt="Gerenciador Eventos - site" class="project-pic" loading="lazy"
-            onclick="abrirLightbox(this.src)" />
-        </div>
-      </div>
-
-      <div class="divisor-com-icone">
-        <span>• • •</span>
-      </div>
-
-      <!-- PopCornHub app-->
-      <div class="content">
-        <div>
-          <h3>PopCornHub</h3>
-          PopcornHub é um aplicativo completo para amantes de cinema, oferecendo informações
-          atualizadas sobre os filmes mais populares do momento e permitindo a navegação por
-          categorias variadas. Com uma busca eficiente, o usuário pode facilmente encontrar títulos ou
-          categorias específicas. Além disso, o aplicativo oferece a funcionalidade de adicionar
-          filmes à lista de favoritos, proporcionando uma experiência personalizada e prática.
-          Desenvolvido em React Native utilizando um API externa. Desenvolvimento feito em grupo.
-          <p class="stacks">
-            <i class="fab fa-react" title="React Native"></i>
-            <i class="fab fa-html5" title="HTML"></i>
-            <i class="fab fa-css3-alt" title="CSS"></i>
-          </p>
-
-          <div class="buttons">
-            <button class="btn" onclick="window.location.href='./aplicacao.html'">Aplicação</button>
-            <button class="btn repository-btn"
-              onclick="openModal('https://github.com/joaocfw/GP1_ReactNative')">Repository</button>
-          </div>
-
-        </div>
-
-        <div class="project-pic-container">
-          <img src="assets/reactNative.png" alt="PopCornHub App" class="project-pic" loading="lazy"
-            onclick="abrirLightbox(this.src)" />
-        </div>
-      </div>
-
-      <div class="divisor-com-icone">
-        <span>• • •</span>
-      </div>
-
-      <!-- Caso Corunas app-->
-      <div class="content">
-        <div>
-          <h3>Caso-Corunas</h3>
-          G4_Enigmas foi desenvolvido em grupo. É um jogo interativo no estilo "detetive", onde
-          os jogadores assumem o papel do investigador Damian, especializado em resolver casos difíceis.
-          A missão é resolver o mistério por trás de uma série de desaparecimentos na pequena e sombria
-          cidade de Corunas. O jogo combina HTML, CSS e JavaScript para proporcionar uma experiência
-          envolvente e misteriosa, com páginas desenhadas para interatividade e exploração. O sistema
-          de envio de emails permite que os jogadores enviem suas teorias ou perguntas diretamente
-          para nossa equipe de suporte.
-          <p class="stacks">
-            <i class="fab fa-html5" title="HTML"></i>
-            <i class="fab fa-css3-alt" title="CSS"></i>
-            <i class="fab fa-js" title="JavaScript"></i>
-          </p>
-
-          <div class="buttons">
-            <button class="btn"
-              onclick="window.location.href='https://caso-corunas.netlify.app/index.html'">Aplicação</button>
-            <button class="btn repository-btn"
-              onclick="openModal('https://github.com/arcarreiro/G4_enigmas')">Repository</button>
-          </div>
-
-
-        </div>
-        <div class="project-pic-container">
-          <img src="assets/curunas.png" alt="Jogo Caso de Corunas" class="project-pic" loading="lazy"
-            onclick="abrirLightbox(this.src)" />
-        </div>
-      </div>
-
-      <div class="divisor-com-icone">
-        <span>• • •</span>
-      </div>
-
-      <!-- Concessionaria java-->
-      <div class="content">
-        <div>
-          <h3>Concessionaria</h3>
-          Desenvolvi este sistema de administração de concessionárias utilizando Java, com o objetivo
-          de gerenciar informações sobre concessionárias e seus carros. A aplicação permite a criação de
-          relatórios, o armazenamento e a recuperação de dados, além de oferecer funcionalidades de
-          filtragem e comparação entre concessionárias.
-          <p class="stacks">
-            <i class="fab fa-java" title="Java"></i>
-          </p>
-
-          <div class="buttons">
-            <button class="btn" onclick="window.location.href='como-executar.html'">Aplicação</button>
-            <button class="btn repository-btn"
-              onclick="openModal('https://github.com/cintra444/poo_individuall/tree/main/trabalho_individual_carro_concessionaria')">Repository</button>
-          </div>
-
-        </div>
-        <div class="project-pic-container">
-          <img src="assets/poo.png" alt="Concessionaria Java" class="project-pic" loading="lazy" onclick="abrirLightbox(this.src)" />
         </div>
       </div>
     </section>
 
-    <section id="about">
-      <hr />
-      <h2><i class="fas fa-user"></i>About</h2>
+    <!-- PROJETOS -->
+    <section id="projetos" class="section">
+      <div class="section-header">
+        <span class="section-eyebrow">
+          <i class="fa-solid fa-laptop-code" aria-hidden="true"></i>
+          Portfólio Técnico
+        </span>
+        <h2 class="section-title">Projetos</h2>
+        <p class="section-subtitle">
+          Aplicações web, mobile e APIs REST desenvolvidas na prática. Explore por categoria ou status e clique em <strong>Detalhes</strong> para ver arquitetura e funcionalidades.
+        </p>
+      </div>
 
-      <div class="about-content">
+      <!-- Filtros -->
+      <div class="filters-bar">
+        <div class="filter-groups">
+          <div class="filter-group" role="group" aria-label="Filtrar projetos por categoria">
+            <span class="filter-label">Categoria:</span>
+            <div id="category-filters" class="filter-group"></div>
+          </div>
+          <div class="filter-group" role="group" aria-label="Filtrar projetos por status">
+            <span class="filter-label">Status:</span>
+            <div id="status-filters" class="filter-group"></div>
+          </div>
+        </div>
+        <span id="projects-count" class="results-count" aria-live="polite"></span>
+      </div>
 
-        Sou Desenvolvedor Full Stack com experiência prática em React, React Native, Java (Spring Boot), TypeScript e
-        PostgreSQL. Participei de projetos completos — de e-commerce a sistemas administrativos e aplicativos mobile —
-        aplicando boas práticas, versionamento com Git/GitHub e metodologias ágeis (SCRUM).
-        <br><br>
-        Atualmente atuo como freelancer, criando APIs e aplicações web/mobile, com foco em performance, escalabilidade e
-        código limpo. Minha formação inclui a Residência em TIC (Serratec/SENAI), onde desenvolvi soluções full stack do
-        zero (front-end, back-end e mobile).
-        <br><br>
-        Tenho como diferencial minha experiência anterior em organização, logística e acessibilidade, além de ser
-        fluente em LIBRAS, o que amplia minha comunicação inclusiva em equipe.
+      <!-- Projeto Principal em Destaque (ServiceGo) -->
+      <div id="featured-project-container"></div>
 
-        Busco oportunidades para colaborar em projetos desafiadores, aprender com profissionais experientes e contribuir
-        para o desenvolvimento de soluções tecnológicas de impacto.
+      <!-- Grid 2 Colunas -->
+      <div id="projects-grid" class="projects-grid"></div>
+
+      <!-- Estado vazio -->
+      <div id="projects-empty" class="empty-state" role="status">
+        <strong>Nenhum projeto encontrado para esta combinação de filtros.</strong>
+        <p class="section-subtitle">Altere a categoria ou o status selecionado para visualizar outros projetos.</p>
+        <button id="reset-filters-btn" type="button" class="btn btn-primary btn-sm">
+          Limpar filtros
+        </button>
       </div>
     </section>
 
-    <section id="contact">
-      <hr />
-      <h2><i class="fas fa-paper-plane"></i>Contact</h2>
+    <!-- HABILIDADES TÉCNICAS -->
+    <section id="habilidades" class="section">
+      <div class="section-header">
+        <span class="section-eyebrow">
+          <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
+          Stack Tecnológica
+        </span>
+        <h2 class="section-title">Habilidades Técnicas</h2>
+        <p class="section-subtitle">
+          Tecnologias, bancos de dados e ferramentas utilizadas no desenvolvimento de aplicações completas.
+        </p>
+      </div>
 
-      <div class="formulario">
-        <form id="contact-form">
+      <div id="skills-grid" class="skills-grid"></div>
+    </section>
 
-          <div class="form-group">
-            <label for="nome">Nome</label>
-            <input type="text" id="nome" name="nome" required>
+    <!-- SOBRE MIM -->
+    <section id="sobre" class="section">
+      <div class="section-header">
+        <span class="section-eyebrow">
+          <i class="fa-solid fa-user" aria-hidden="true"></i>
+          Trajetória &amp; Diferenciais
+        </span>
+        <h2 class="section-title">Sobre mim</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-story">
+          <p>
+            Sou <strong>Desenvolvedor Full Stack</strong> com formação na Residência em TIC do <strong>Serratec/SENAI-RJ</strong> e experiência prática no desenvolvimento de aplicações web, aplicativos mobile e APIs REST.
+          </p>
+          <p>
+            Atuo como freelancer construindo soluções completas — do backend em Java e PostgreSQL até interfaces em React e React Native — com foco em clareza de código, organização e aplicação de boas práticas.
+          </p>
+          <p>
+            Tenho interesse contínuo em arquitetura de software, versionamento com Git/GitHub, metodologias ágeis (SCRUM) e busco oportunidades para colaborar com equipes de tecnologia em projetos desafiadores.
+          </p>
+        </div>
+
+        <aside class="differentials-panel" aria-label="Diferenciais profissionais">
+          <h3 class="differentials-title">Diferenciais</h3>
+          <div class="differentials-list">
+            <div class="differential-item">
+              <i class="fa-solid fa-hands" aria-hidden="true"></i>
+              <div>
+                <strong>Fluência em LIBRAS</strong>
+                <span>Comunicação inclusiva e colaboração acessível em equipe.</span>
+              </div>
+            </div>
+            <div class="differential-item">
+              <i class="fa-solid fa-universal-access" aria-hidden="true"></i>
+              <div>
+                <strong>Foco em Acessibilidade</strong>
+                <span>Atenção à usabilidade, contraste e navegação inclusiva.</span>
+              </div>
+            </div>
+            <div class="differential-item">
+              <i class="fa-solid fa-boxes-stacked" aria-hidden="true"></i>
+              <div>
+                <strong>Organização e Logística</strong>
+                <span>Experiência prévia aplicada a processos e resolução de problemas.</span>
+              </div>
+            </div>
+            <div class="differential-item">
+              <i class="fa-solid fa-laptop-file" aria-hidden="true"></i>
+              <div>
+                <strong>Atuação Freelancer</strong>
+                <span>Vivência prática entregando sistemas web, mobile e APIs.</span>
+              </div>
+            </div>
+            <div class="differential-item">
+              <i class="fa-solid fa-seedling" aria-hidden="true"></i>
+              <div>
+                <strong>Aprendizado Contínuo</strong>
+                <span>Evolução constante em arquitetura e boas práticas de software.</span>
+              </div>
+            </div>
           </div>
-
-          <div class="form-group">
-            <label for="email">Email</label>
-            <input type="email" id="email" name="email" required>
-          </div>
-
-          <div class="form-group">
-            <label for="mensagem">Mensagem</label>
-            <textarea id="mensagem" name="mensagem" required></textarea>
-          </div>
-
-          <button type="submit" class="btn">Enviar</button>
-          <div id="form-status" aria-live="polite" class="form-feedback"></div>
-        </form>
+        </aside>
       </div>
     </section>
 
+    <!-- FORMAÇÃO -->
+    <section id="formacao" class="section">
+      <div class="section-header">
+        <span class="section-eyebrow">
+          <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+          Base Acadêmica e Prática
+        </span>
+        <h2 class="section-title">Formação</h2>
+      </div>
 
-  </div>
+      <div class="education-grid">
+        <article class="education-card">
+          <div class="education-top">
+            <span class="education-inst">Serratec / SENAI-RJ</span>
+            <span class="status-badge status-finalizado">Concluída</span>
+          </div>
+          <h3 class="education-title">Residência em TIC — Desenvolvimento Full Stack</h3>
+          <p class="education-desc">
+            Formação prática e intensiva com desenvolvimento de projetos completos do zero envolvendo back-end, front-end, mobile, bancos de dados e trabalho em equipe com SCRUM.
+          </p>
+        </article>
+
+        <article class="education-card">
+          <div class="education-top">
+            <span class="education-inst">Univesp</span>
+            <span class="status-badge status-desenvolvimento">Em andamento</span>
+          </div>
+          <h3 class="education-title">Bacharelado em Tecnologia da Informação</h3>
+          <p class="education-desc">
+            Graduação superior voltada aos fundamentos de computação, sistemas de informação, engenharia de software e resolução estruturada de problemas.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="section">
+      <div class="section-header">
+        <span class="section-eyebrow">
+          <i class="fa-regular fa-paper-plane" aria-hidden="true"></i>
+          Contato
+        </span>
+        <h2 class="section-title">Vamos conversar sobre tecnologia e oportunidades?</h2>
+        <p class="section-subtitle">
+          Estou disponível para oportunidades como Desenvolvedor Full Stack e projetos freelance. Escolha o canal mais prático ou envie uma mensagem pelo formulário.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info-card">
+          <h3>Canais diretos</h3>
+          <div class="contact-channels">
+            <div class="channel-row">
+              <div class="channel-main">
+                <span class="channel-icon" aria-hidden="true"><i class="fa-regular fa-envelope"></i></span>
+                <div>
+                  <span class="channel-label">E-mail</span>
+                  <a href="mailto:cintra.eber@gmail.com" class="channel-value">cintra.eber@gmail.com</a>
+                </div>
+              </div>
+              <button type="button" id="copy-email-btn" class="copy-btn" data-copy-email="cintra.eber@gmail.com">
+                Copiar
+              </button>
+            </div>
+
+            <a
+              href="https://wa.me/5522988355740"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="channel-row"
+            >
+              <div class="channel-main">
+                <span class="channel-icon" aria-hidden="true"><i class="fa-brands fa-whatsapp"></i></span>
+                <div>
+                  <span class="channel-label">WhatsApp</span>
+                  <span class="channel-value">(22) 98835-5740</span>
+                </div>
+              </div>
+              <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/ebercintra/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="channel-row"
+            >
+              <div class="channel-main">
+                <span class="channel-icon" aria-hidden="true"><i class="fa-brands fa-linkedin-in"></i></span>
+                <div>
+                  <span class="channel-label">LinkedIn</span>
+                  <span class="channel-value">linkedin.com/in/ebercintra</span>
+                </div>
+              </div>
+              <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+            </a>
+
+            <a
+              href="https://github.com/cintra444"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="channel-row"
+            >
+              <div class="channel-main">
+                <span class="channel-icon" aria-hidden="true"><i class="fa-brands fa-github"></i></span>
+                <div>
+                  <span class="channel-label">GitHub</span>
+                  <span class="channel-value">github.com/cintra444</span>
+                </div>
+              </div>
+              <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form-card">
+          <form id="contact-form" class="form-grid" novalidate>
+            <div class="honeypot-field" aria-hidden="true">
+              <label for="website">Não preencha este campo</label>
+              <input type="text" id="website" name="website" tabindex="-1" autocomplete="off" />
+            </div>
+
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="nome">Nome <span class="required-mark" aria-hidden="true">*</span></label>
+                <input
+                  type="text"
+                  id="nome"
+                  name="nome"
+                  placeholder="Seu nome"
+                  required
+                  autocomplete="name"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="email">E-mail <span class="required-mark" aria-hidden="true">*</span></label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="voce@empresa.com"
+                  required
+                  autocomplete="email"
+                />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="assunto">Assunto (opcional)</label>
+              <input
+                type="text"
+                id="assunto"
+                name="assunto"
+                placeholder="Oportunidade, projeto ou dúvida"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="mensagem">Mensagem <span class="required-mark" aria-hidden="true">*</span></label>
+              <textarea
+                id="mensagem"
+                name="mensagem"
+                placeholder="Conte brevemente como posso ajudar..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">
+              <i class="fa-regular fa-paper-plane" aria-hidden="true"></i>
+              Enviar mensagem
+            </button>
+
+            <div id="form-status" class="form-feedback" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
   <footer class="footer">
-    <p>&copy; 2025 - Todos os direitos reservados | Desenvolvido por Eber Cintra | (22) 98835-5740</p>
-    <div class="social-icons">
-      <a href="https://github.com/cintra444" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
-      <a href="https://www.linkedin.com/in/ebercintra/" target="_blank" rel="noopener"><i
-          class="fab fa-linkedin"></i></a>
-      <a href="https://wa.me/552298835570" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i></a>
-      <a href="assets/eber_curriculo_.pdf" target="_blank" title="Curriculum Vitae" rel="noopener"><i
-          class="fas fa-file-alt icon"></i></a>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <strong>Eber Cintra</strong>
+        <span>Desenvolvedor Full Stack • Java, Spring Boot, React &amp; React Native</span>
+      </div>
+
+      <nav class="footer-nav" aria-label="Navegação do rodapé">
+        <a href="#inicio">Início</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <div class="social-icons">
+        <a href="https://github.com/cintra444" target="_blank" rel="noopener noreferrer" aria-label="GitHub de Eber Cintra">
+          <i class="fa-brands fa-github" aria-hidden="true"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/ebercintra/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Eber Cintra">
+          <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+        </a>
+        <a href="https://wa.me/5522988355740" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp de Eber Cintra">
+          <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+        </a>
+        <a href="assets/eber_curriculo_.pdf" target="_blank" rel="noopener noreferrer" aria-label="Currículo em PDF de Eber Cintra" title="Currículo em PDF">
+          <i class="fa-regular fa-file-pdf" aria-hidden="true"></i>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; <span id="current-year">2026</span> Eber Cintra. Todos os direitos reservados.</span>
+      <span>(22) 98835-5740 • cintra.eber@gmail.com</span>
     </div>
   </footer>
-  <script src="script.js"></script>
-  <div id="lightbox" class="lightbox" tabindex="-1" role="dialog" aria-modal="true" aria-label="Imagem ampliada" onclick="if(event.target===this)fecharLightbox()">
-    <button type="button" class="lightbox-close" onclick="fecharLightbox()" aria-label="Fechar">×</button>
-    <img id="lightbox-img" alt="Imagem ampliada" onclick="fecharLightbox()" />
+
+  <!-- MODAL DE DETALHES DO PROJETO -->
+  <div
+    id="project-modal"
+    class="modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="project-modal-title"
+  >
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <div id="project-modal-badges" class="featured-badges"></div>
+          <h3 id="project-modal-title" class="modal-title"></h3>
+        </div>
+        <button
+          id="project-modal-close"
+          type="button"
+          class="icon-btn"
+          aria-label="Fechar detalhes do projeto"
+        >
+          <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
+      </div>
+      <div id="project-modal-body" class="modal-body"></div>
+    </div>
   </div>
 
+  <!-- LIGHTBOX -->
+  <div
+    id="lightbox"
+    class="lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Visualização ampliada da imagem"
+  >
+    <button
+      id="lightbox-close"
+      type="button"
+      class="lightbox-close"
+      aria-label="Fechar imagem ampliada"
+    >
+      &times;
+    </button>
+    <img id="lightbox-img" src="" alt="Imagem ampliada do projeto" />
+  </div>
 </body>
 
 </html>

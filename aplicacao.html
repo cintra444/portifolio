@@ -1,34 +1,37 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Em desenvolvimento</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projeto em desenvolvimento | Eber Cintra</title>
+  <link rel="icon" href="assets/logo.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+  <script src="js/modules/theme.js" defer></script>
+  <script defer>
+    document.addEventListener("DOMContentLoaded", () => {
+      window.PortfolioModules?.initTheme?.();
+    });
+  </script>
 </head>
+
 <body>
-    <h1>Aplicação em desenvolvimento - em breve o deploy estará disponível</h1>
-    <p>Esta aplicação está em desenvolvimento e não está disponível no momento.</p>
-    <p>Por favor, volte mais tarde.</p>
-    <footer>
-        <p>&copy; 2025 | Desenvolvido por Eber Cintra. Todos os direitos reservados.</p>
-    </footer>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f4f4f4;
-            color: #333;
-            text-align: center;
-            padding: 50px;
-        }
-        h1 {
-            color: #e74c3c;
-        }
-        footer {
-            margin-top: 20px;
-            font-size: 0.8em;
-            color: #777;
-        }
-    </style>
-    </body>
+  <main class="container" style="padding: 64px 20px; max-width: 680px;">
+    <article class="about-story" style="text-align: center; align-items: center;">
+      <span class="status-badge status-desenvolvimento">Em desenvolvimento</span>
+      <h1 class="section-title" style="font-size: 1.65rem;">Demonstração ainda não publicada</h1>
+      <p>
+        Esta aplicação ainda não possui deploy público ativo. Você pode conferir os detalhes técnicos e projetos disponíveis diretamente na página principal do portfólio.
+      </p>
+      <a href="index.html#projetos" class="btn btn-primary">Voltar para Projetos</a>
+    </article>
+  </main>
+</body>
 
 </html>

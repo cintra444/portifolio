@@ -1,104 +1,84 @@
 # Portfólio | Eber Cintra
 
-Portfólio profissional de **Eber Cintra**, Desenvolvedor Full Stack, com foco em projetos web e mobile.
+Portfólio profissional de **Eber Cintra**, Desenvolvedor Full Stack, com foco em aplicações web, mobile e APIs REST.
 
-## Visão geral
-
-Este projeto é um site estático que apresenta:
-- Perfil profissional e stack técnica
-- Projetos com links de aplicação e repositório
-- Resumo de trajetória e diferenciais
-- Formulário de contato com envio via EmailJS
+Publicado em: [portifolio-eber.netlify.app](https://portifolio-eber.netlify.app/)
 
 ## Stack
 
-- HTML5
-- CSS3
-- JavaScript (Vanilla)
-- EmailJS
-- Font Awesome
-
-## Funcionalidades principais
-
-- Navegação fixa com scroll suave
-- Menu responsivo para mobile
-- Tema claro/escuro com persistência no `localStorage`
-- Seção `Works` com cards de projetos
-- Lightbox para imagens
-- Modal para solicitação de acesso a repositórios privados
-- Formulário de contato com validação e feedback visual
+- **HTML5** semântico
+- **CSS3** com Design Tokens e suporte a tema claro/escuro
+- **JavaScript (Vanilla)** modularizado por responsabilidades
+- **EmailJS** para envio de mensagens do formulário de contato
+- **Font Awesome** e **Google Fonts (Poppins)**
 
 ## Estrutura do projeto
 
 ```text
 portifolio/
-|-- index.html
-|-- style.css
-|-- script.js
-|-- aplicacao.html
-|-- como-executar.html
-|-- README.md
-`-- assets/
+├── index.html
+├── style.css
+├── como-executar.html
+├── aplicacao.html
+├── robots.txt
+├── sitemap.xml
+├── assets/
+└── js/
+    ├── main.js
+    ├── data/
+    │   ├── projects.js
+    │   └── skills.js
+    └── modules/
+        ├── utils.js
+        ├── theme.js
+        ├── navbar.js
+        ├── modals.js
+        ├── projects.js
+        ├── skills.js
+        └── contact.js
 ```
 
-## Como rodar localmente
+## Funcionalidades principais
 
-1. Clone ou baixe o projeto.
-2. Abra a pasta no terminal.
-3. Escolha uma opção:
+- Navegação responsiva com destaque de seção ativa e respeito a `prefers-reduced-motion`
+- Tema claro/escuro com preferência do sistema operacional e persistência em `localStorage`
+- Seção de **Projetos** com destaque para o **ServiceGo**, filtros por categoria/status sem recarregamento, modal de detalhes e lightbox acessível
+- Dados centralizados em `js/data/projects.js` e `js/data/skills.js`
+- Seções dedicadas para **Habilidades Técnicas**, **Sobre mim**, **Formação** e **Contato**
+- Formulário de contato com validação, campo Assunto opcional, proteção anti-spam e integração EmailJS
 
-**Opção A: abrir direto no navegador**
-- Execute `index.html`.
+## Como configurar o ServiceGo após publicar
 
-**Opção B: servidor local (recomendado)**
-```bash
-npx serve .
-```
-ou
-```bash
-python -m http.server 8000
-```
+Em `js/data/projects.js`, localize o objeto `id: "servicego"` e preencha:
+- `urlDemo`: URL pública da aplicação
+- `urlRepositorio`: URL do repositório público no GitHub
+- `imagem` e `imagens`: caminhos das capturas reais em `assets/`
 
-4. Acesse no navegador:
-- `http://localhost:3000` (ou porta exibida)
+Os botões de demonstração, código e galeria aparecerão automaticamente.
 
-## Configuração do formulário (EmailJS)
+## Como executar localmente
 
-Se quiser reutilizar este portfólio com sua própria conta:
+1. Abra a pasta do projeto no terminal.
+2. Inicie um servidor local estático:
+   ```bash
+   npx serve .
+   ```
+   ou
+   ```bash
+   python -m http.server 8000
+   ```
+3. Acesse no navegador o endereço exibido no terminal (ex.: `http://localhost:3000` ou `http://localhost:8000`).
 
-1. Crie conta em [EmailJS](https://www.emailjs.com/)
-2. Crie um `Service` e um `Template`
-3. Atualize a chave pública em `index.html` (`emailjs.init(...)`)
-4. Atualize IDs de serviço/template em `script.js`
+## Publicação na Netlify
 
-## Projetos em destaque
-
-- Escribo
-- Fruttyoog (API)
-- FruttyoogApp
-- Petrópolis Participa (API e Front)
-- Gerenciador de Eventos (API e Front)
-- PopCornHub
-- Caso-Corunas
-- Concessionária (Java)
-
-## Publicação
-
-Checklist rápido antes de publicar:
-- Preencher `og:url` com a URL final do site
-- Garantir `og:image` com URL absoluta
-- Revisar links externos e repositórios
-- Rodar teste de qualidade no Lighthouse
+Como o projeto utiliza HTML, CSS e JavaScript estáticos sem etapa de build:
+1. Conecte o repositório na Netlify (ou faça upload manual da pasta).
+2. Deixe **Build command** vazio.
+3. Defina **Publish directory** como `.` (raiz do repositório).
 
 ## Contato
 
-- Email: **cintra.eber@gmail.com**
+- E-mail: **cintra.eber@gmail.com**
+- WhatsApp: **(22) 98835-5740**
 - GitHub: [github.com/cintra444](https://github.com/cintra444)
 - LinkedIn: [linkedin.com/in/ebercintra](https://www.linkedin.com/in/ebercintra/)
-- WhatsApp: **(22) 98835-5740**
-
-CV disponível em `assets/eber_curriculo_.pdf`.
-
-## Licença
-
-© 2025 Eber Cintra. Todos os direitos reservados.

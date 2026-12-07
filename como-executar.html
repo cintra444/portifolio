@@ -1,62 +1,82 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Como executar arquivo .jar</title>
-    <style>
-        body {
-            font-family: poppins, sans-serif;
-            background-color: rgb(241, 252, 252);
-            margin: 0;
-            padding: 20px;
-        }
-        h1 {
-            color: #0F1B61;
-        }
-        h2 {
-            color: #0F1B61;
-        }
-        p, li {
-            color: #0F1B61;
-        }
-        .btn {
-            background-color: #0F1B61;
-            color: white;
-            padding: 10px 20px;
-            border: none;
-            border-radius: 5px;
-            cursor: pointer;
-            text-decoration: none;
-        }
-        .btn:hover {
-            background-color: #7F00E0;
-        }
-        pre {
-            background-color: #eee;
-            padding: 10px;
-            border-radius: 5px;
-        }
-        ol {
-            padding-left: 20px;
-        }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Como executar — Sistema de Concessionária (.jar) | Eber Cintra</title>
+  <link rel="icon" href="assets/logo.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+  />
+  <link rel="stylesheet" href="style.css" />
+  <script src="js/modules/theme.js" defer></script>
+  <script defer>
+    document.addEventListener("DOMContentLoaded", () => {
+      window.PortfolioModules?.initTheme?.();
+    });
+  </script>
 </head>
+
 <body>
-    <h1>Para acessar essa aplicação, será necessário executar o arquivo .jar.</h1>
-    <p><a href="./assets/projeto_final.jar" download>
-        <button class="btn">Download projeto_final.jar</button>
-    </a></p>
-    <h2>Como executar o arquivo .jar</h2>
-    <ol>
-        <li>Baixe o Java se ainda não tiver instalado: <a href="https://www.java.com/pt-BR/download/">java.com</a></li>
-        <p><li>Baixe o arquivo <code>projeto_final.jar</code></li></p>
-        <p><li>Abra o terminal (windows+r e digite "cmd")</li></p>
-        <li>Execute o comando:
-            <pre>java -jar projeto_final.jar</pre>
-        </li>
-    </ol>
-    <p>Se o Java estiver instalado corretamente, o arquivo .jar será executado.</p>
-    <p>Se você encontrar algum erro, verifique se o Java está instalado e configurado corretamente no seu sistema.</p>
+  <main class="container" style="padding: 40px 20px; max-width: 820px;">
+    <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 24px;">
+      <a href="index.html#projetos" class="btn btn-secondary btn-sm">
+        <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+        Voltar aos projetos
+      </a>
+      <button
+        id="theme-toggle"
+        type="button"
+        class="icon-btn"
+        aria-label="Alternar tema claro e escuro"
+        aria-pressed="false"
+      >
+        <i class="fa-solid fa-moon" aria-hidden="true"></i>
+      </button>
+    </div>
+
+    <article class="about-story">
+      <div class="section-header" style="margin-bottom: 8px;">
+        <span class="section-eyebrow">Execução Local (.jar)</span>
+        <h1 class="section-title" style="font-size: clamp(1.5rem, 3vw, 2rem);">
+          Sistema de Concessionária em Java
+        </h1>
+      </div>
+
+      <p>
+        Para executar esta aplicação localmente, faça o download do pacote <code>projeto_final.jar</code> e utilize o Java Runtime Environment (JRE) ou JDK instalado no computador.
+      </p>
+
+      <div>
+        <a href="./assets/projeto_final.jar" download class="btn btn-primary">
+          <i class="fa-solid fa-download" aria-hidden="true"></i>
+          Download projeto_final.jar
+        </a>
+      </div>
+
+      <div class="modal-block" style="margin-top: 8px;">
+        <h4>Passo a passo para execução</h4>
+        <ol style="padding-left: 20px; display: grid; gap: 8px; color: var(--muted); font-size: 0.94rem;">
+          <li>
+            Caso ainda não tenha o Java instalado, baixe a versão compatível em
+            <a href="https://www.java.com/pt-BR/download/" target="_blank" rel="noopener noreferrer" style="color: var(--primary); font-weight: 600;">java.com</a>.
+          </li>
+          <li>Faça o download do arquivo <code>projeto_final.jar</code> acima.</li>
+          <li>Abra o terminal na pasta onde o arquivo foi salvo.</li>
+          <li>Execute o comando abaixo:</li>
+        </ol>
+        <pre style="margin-top: 10px; padding: 12px 14px; border-radius: 10px; background: var(--surface-elevated); border: 1px solid var(--border-subtle); overflow-x: auto; font-size: 0.9rem;"><code>java -jar projeto_final.jar</code></pre>
+      </div>
+    </article>
+  </main>
 </body>
+
 </html>
