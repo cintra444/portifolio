@@ -16,7 +16,7 @@
   --secondary-soft: rgba(245, 158, 11, 0.14);
   --border: #cbd5e1;
   --border-subtle: rgba(203, 213, 225, 0.75);
-  --nav-bg: rgba(255, 255, 255, 0.88);
+  --nav-bg: rgba(255, 255, 255, 0.95);
   --shadow-sm: 0 4px 14px rgba(15, 23, 42, 0.05);
   --shadow-md: 0 12px 28px rgba(15, 23, 42, 0.08);
   --shadow-lg: 0 20px 44px rgba(15, 23, 42, 0.12);
@@ -53,7 +53,7 @@ body.dark-mode {
   --secondary-soft: rgba(251, 191, 36, 0.14);
   --border: #1f3342;
   --border-subtle: rgba(31, 51, 66, 0.9);
-  --nav-bg: rgba(7, 19, 25, 0.88);
+  --nav-bg: rgba(7, 19, 25, 0.95);
   --shadow-sm: 0 4px 16px rgba(2, 6, 23, 0.3);
   --shadow-md: 0 12px 30px rgba(2, 6, 23, 0.42);
   --shadow-lg: 0 22px 48px rgba(2, 6, 23, 0.58);
@@ -179,6 +179,19 @@ body.dark-mode .skip-link {
   top: 12px;
   z-index: 999;
   padding: 12px 20px 0;
+  transition: transform 0.28s ease, opacity 0.2s ease;
+}
+
+.site-header.nav-hidden {
+  transform: translateY(calc(-100% - 18px));
+  opacity: 0;
+  pointer-events: none;
+}
+
+.site-header:focus-within {
+  transform: translateY(0);
+  opacity: 1;
+  pointer-events: auto;
 }
 
 .nav {

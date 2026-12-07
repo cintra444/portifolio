@@ -15,7 +15,11 @@ window.PortfolioModules.initProjects = function initProjects(modalController) {
   if (!gridContainer || !featuredContainer) return;
 
   const categories = ["Todos", "Full Stack", "Backend", "Frontend", "Mobile"];
-  const statuses = ["Todos", "Finalizado", "Em desenvolvimento", "Projeto em grupo"];
+  const allStatuses = ["Finalizado", "Em desenvolvimento", "Projeto em grupo"];
+  const statuses = [
+    "Todos",
+    ...allStatuses.filter((status) => projects.some((p) => p.status === status))
+  ];
 
   let selectedCategory = "Todos";
   let selectedStatus = "Todos";

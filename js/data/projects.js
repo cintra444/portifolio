@@ -182,9 +182,9 @@ window.PortfolioData.projects = [
     nome: "Fruttyoog (API REST + App Mobile)",
     destaque: false,
     categoria: ["Full Stack", "Backend", "Mobile"],
-    status: "Em desenvolvimento",
+    status: "Finalizado",
     descricao:
-      "Sistema em desenvolvimento para gestão de empresa de produtos caseiros: API REST em Java/Spring Boot (JWT, Twilio, iText) e aplicativo em React Native com TypeScript.",
+      "Sistema para gestão de empresa de produtos caseiros: API REST em Java/Spring Boot (JWT, Twilio, iText) e aplicativo em React Native com TypeScript.",
     imagem: "assets/fruttyoog.png",
     imagens: [
       {
@@ -202,7 +202,7 @@ window.PortfolioData.projects = [
     urlRepositorio: "",
     detalhes: {
       visaoGeral:
-        "Ecossistema em desenvolvimento para controle comercial de produtos caseiros variados, unindo backend CRUD em Spring Boot e aplicativo mobile.",
+        "Ecossistema completo para controle comercial de produtos caseiros variados, unindo backend CRUD em Spring Boot e aplicativo mobile.",
       problema:
         "Organizar categorias de produtos, clientes, fornecedores, compras e pedidos em um fluxo unificado.",
       objetivo:
